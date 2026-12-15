@@ -32,7 +32,7 @@
 - **Education:** B.E. in Computer Science & Engineering at **RNS Institute of Technology, Bengaluru** (`pavanchakravarti25cs@rnsit.ac.in`)
 - **Primary Focus:** **Full-Stack Web Engineering**, **AI/ML**, and **Algorithmic Problem Solving**
 - **Currently Targeting:** **SDE / Full-Stack / AI-ML Internships** & **2027–2029 Placements**
-- **Engineering Approach:** Modular architecture, verifiable unit/integration tests (`Vitest`, `JUnit 4`), and shipping live deployed products
+- **Engineering Approach:** Modular architecture, verifiable unit/integration tests (`Vitest`, `JUnit 4`), and shipping live web &amp; Windows products (2 published on the Microsoft Store)
 - **Direct Contact:** [chakravarti.official.23@gmail.com](mailto:chakravarti.official.23@gmail.com) · [LinkedIn](https://www.linkedin.com/in/pavanchakravarti)
 
 ---
@@ -88,6 +88,39 @@
 | **EcoTrack** | Layered `model / calculation / service / components / ui / utils` architecture, anti-aliased `Graphics2D` charts, pure-Java `PdfDocumentWriter` with Flate (`DeflaterOutputStream`) compression. | `JUnit 4` test suite across calculation, validation, service, and UI navigation layers. |
 
 </details>
+
+---
+
+### Published Microsoft Store Apps
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>04 · Varti Universal PC Calculator</h4>
+      <p><sub>Published Windows 10/11 desktop productivity suite featuring financial/EMI amortization &amp; P&amp;L analyzers, scientific math engine, unit/date utilities, visual charts, and PDF report export.</sub></p>
+      <p>
+        <code>Windows 10/11</code> <code>Desktop Utility</code> <code>Analytics &amp; PDF</code>
+      </p>
+      <p>
+        <a href="https://apps.microsoft.com/detail/9NZGRBMB33QL?hl=en-us&gl=IN&ocid=pdpshare">
+          <img src="https://img.shields.io/badge/Microsoft_Store-Varti_Calculator-0B0D10?style=flat-square&logo=windows&logoColor=white" alt="Varti Universal PC Calculator on Microsoft Store" />
+        </a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>05 · Varti HT (Habit Tracker)</h4>
+      <p><sub>Published Windows 10/11 habit-building and routine-tracking application for 30-day goal setting, streak maintenance, progressive workout plans, and visual performance charts.</sub></p>
+      <p>
+        <code>Windows 10/11</code> <code>Productivity</code> <code>Streak Analytics</code>
+      </p>
+      <p>
+        <a href="https://apps.microsoft.com/detail/9NKVMS24FR4P?hl=en-us&gl=IN&ocid=pdpshare">
+          <img src="https://img.shields.io/badge/Microsoft_Store-Varti_HT-0B0D10?style=flat-square&logo=windows&logoColor=white" alt="Varti HT on Microsoft Store" />
+        </a>
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
