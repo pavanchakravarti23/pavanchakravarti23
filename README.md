@@ -1,16 +1,168 @@
-## Hi there 👋
+<p align="center">
+  <img src="assets/hero-monochrome.svg" alt="Pavan Chakravarti — Minimalist Monochrome Engineer" width="100%" />
+</p>
 
-<!--
-**pavanchakravarti23/pavanchakravarti23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=E2E8F0&center=true&vCenter=true&width=640&lines=Full-Stack+Web+%26+AI%2FML+Enthusiast;Graph+Algorithms+%26+Systems+Builder;B.E.+CSE+%40+RNSIT+Bengaluru+%C2%B7+Open+to+Internships" alt="Typing Animation" />
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="mailto:chakravarti.official.23@gmail.com">
+    <img src="https://img.shields.io/badge/Email-chakravarti.official.23%40gmail.com-0B0D10?style=for-the-badge&logo=gmail&logoColor=white" alt="Personal Email" />
+  </a>
+  <a href="https://www.linkedin.com/in/pavanchakravarti">
+    <img src="https://img.shields.io/badge/LinkedIn-Pavan_Chakravarti-111418?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://varti-a1acc.web.app/">
+    <img src="https://img.shields.io/badge/Live_App-PlantCare-181C22?style=for-the-badge&logo=firebase&logoColor=white" alt="PlantCare Live App" />
+  </a>
+  <a href="https://pavanchakravarti23.github.io/Smart-Traffic-Management-Optimizing-Urban-Traffic-Flow/">
+    <img src="https://img.shields.io/badge/Live_Sim-FlowCity-181C22?style=for-the-badge&logo=githubpages&logoColor=white" alt="FlowCity Live Demo" />
+  </a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=pavanchakravarti23&label=Profile%20Views&color=111418&style=flat-square" alt="Profile Views" />
+</p>
+
+---
+
+### About Me
+
+- **Education:** B.E. in Computer Science & Engineering at **RNS Institute of Technology, Bengaluru** (`pavanchakravarti25cs@rnsit.ac.in`)
+- **Primary Focus:** **Full-Stack Web Engineering**, **AI/ML**, and **Algorithmic Problem Solving**
+- **Currently Targeting:** **SDE / Full-Stack / AI-ML Internships** & **2027–2029 Placements**
+- **Engineering Approach:** Modular architecture, verifiable unit/integration tests (`Vitest`, `JUnit 4`), and shipping live deployed products
+- **Direct Contact:** [chakravarti.official.23@gmail.com](mailto:chakravarti.official.23@gmail.com) · [LinkedIn](https://www.linkedin.com/in/pavanchakravarti)
+
+---
+
+### Selected Engineering Projects
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>01 · PlantCare Platform</h4>
+      <p><sub>Full-stack smart plant &amp; agri-care platform with 3 community roles, Open-Meteo weather physics, and 5 km outbreak geo-mapping.</sub></p>
+      <p>
+        <code>ES6+</code> <code>Vite 6</code> <code>Supabase</code> <code>Leaflet</code> <code>Vitest</code>
+      </p>
+      <p>
+        <a href="https://varti-a1acc.web.app/"><strong>Live App</strong></a> ·
+        <a href="https://github.com/pavanchakravarti23/PLANTCARE-SMART-PLANT-CARE-MANAGEMENT-SYSTEM"><strong>Repository</strong></a>
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h4>02 · FlowCity Traffic</h4>
+      <p><sub>Zero-dependency interactive graph simulation implementing Dijkstra, A*, BFS, and Yen's K-Shortest Paths with emergency routing.</sub></p>
+      <p>
+        <code>Vanilla JS</code> <code>Graph Theory</code> <code>Min-Heap</code> <code>HTML5</code>
+      </p>
+      <p>
+        <a href="https://pavanchakravarti23.github.io/Smart-Traffic-Management-Optimizing-Urban-Traffic-Flow/"><strong>Live Demo</strong></a> ·
+        <a href="https://github.com/pavanchakravarti23/Smart-Traffic-Management-Optimizing-Urban-Traffic-Flow"><strong>Repository</strong></a>
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h4>03 · EcoTrack Desktop</h4>
+      <p><sub>Offline Java Swing analytics suite with custom Graphics2D charts, What-If simulator, and pure-Java PDF 1.4 report generation.</sub></p>
+      <p>
+        <code>Java 17+</code> <code>Swing</code> <code>Graphics2D</code> <code>Maven</code> <code>JUnit 4</code>
+      </p>
+      <p>
+        <a href="https://github.com/pavanchakravarti23/EcoTrack-Personal-Carbon-Footprint-Calculator"><strong>Repository</strong></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><strong>Technical &amp; Interview Deep-Dive</strong> (click to expand architecture, algorithms &amp; testing highlights)</summary>
+
+<br />
+
+| Project | Core Engineering Highlights | Verification &amp; Tooling |
+| :--- | :--- | :--- |
+| **PlantCare** | Dual browser persistence (`IndexedDB` + `LocalStorage`), Supabase Auth/Storage/Realtime sync, Open-Meteo `ET₀` &amp; spray-window physics, Web Speech API (`EN/HI/KN`), Leaflet + Overpass API. | `Vitest` + `JSDOM` unit &amp; integration tests, Firebase Hosting CI/CD. |
+| **FlowCity** | Custom `Map`-based weighted `Graph` &amp; binary `MinPriorityQueue`, Dijkstra (`O((V+E) log V)`), Yen's K-Shortest Paths (`K=3`), A\* with admissible heuristic, live step-by-step execution trace. | Zero-dependency single-page architecture, GitHub Pages CI/CD. |
+| **EcoTrack** | Layered `model / calculation / service / components / ui / utils` architecture, anti-aliased `Graphics2D` charts, pure-Java `PdfDocumentWriter` with Flate (`DeflaterOutputStream`) compression. | `JUnit 4` test suite across calculation, validation, service, and UI navigation layers. |
+
+</details>
+
+---
+
+### Tech Stack & Tools
+
+<table>
+  <tr>
+    <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="42" height="42" alt="Java" />
+      <br /><sub>Java 17+</sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="42" height="42" alt="JavaScript" />
+      <br /><sub>JavaScript</sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="42" height="42" alt="HTML5" />
+      <br /><sub>HTML5</sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="42" height="42" alt="CSS3" />
+      <br /><sub>CSS3</sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vitejs/vitejs-original.svg" width="42" height="42" alt="Vite" />
+      <br /><sub>Vite</sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg" width="42" height="42" alt="Supabase" />
+      <br /><sub>Supabase</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-plain.svg" width="42" height="42" alt="Firebase" />
+      <br /><sub>Firebase</sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="42" height="42" alt="PostgreSQL" />
+      <br /><sub>PostgreSQL</sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/maven/maven-original.svg" width="42" height="42" alt="Maven" />
+      <br /><sub>Maven</sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vitest/vitest-original.svg" width="42" height="42" alt="Vitest" />
+      <br /><sub>Vitest</sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="42" height="42" alt="Git" />
+      <br /><sub>Git</sub>
+    </td>
+    <td align="center" width="96">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" width="42" height="42" alt="GitHub Actions" />
+      <br /><sub>Actions</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+### GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=pavanchakravarti23&show_icons=true&hide_border=true&bg_color=0B0D10&title_color=FFFFFF&text_color=94A3B8&icon_color=FFFFFF" alt="Pavan Chakravarti GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pavanchakravarti23&layout=compact&hide_border=true&bg_color=0B0D10&title_color=FFFFFF&text_color=94A3B8" alt="Top Languages" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=pavanchakravarti23&hide_border=true&background=0B0D10&ring=FFFFFF&fire=E2E8F0&currStreakLabel=FFFFFF&sideLabels=94A3B8&currStreakNum=FFFFFF&sideNums=CBD5E1&dates=64748B" alt="GitHub Streak" height="165" />
+</p>
+
+---
+
+<p align="center">
+  <sub>Available for Full-Stack Web &amp; AI/ML Internships · Reach out via <a href="mailto:chakravarti.official.23@gmail.com">Email</a> or <a href="https://www.linkedin.com/in/pavanchakravarti">LinkedIn</a></sub>
+</p>
