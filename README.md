@@ -95,53 +95,37 @@
 
 <table>
   <tr>
-    <td align="center" width="96">
+    <td align="center" width="110">
       <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="42" height="42" alt="Java" />
       <br /><sub>Java 17+</sub>
     </td>
-    <td align="center" width="96">
+    <td align="center" width="110">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="42" height="42" alt="Python" />
+      <br /><sub>Python</sub>
+    </td>
+    <td align="center" width="110">
       <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="42" height="42" alt="JavaScript" />
       <br /><sub>JavaScript</sub>
     </td>
-    <td align="center" width="96">
+    <td align="center" width="110">
       <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="42" height="42" alt="HTML5" />
       <br /><sub>HTML5</sub>
     </td>
-    <td align="center" width="96">
+  </tr>
+  <tr>
+    <td align="center" width="110">
       <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="42" height="42" alt="CSS3" />
       <br /><sub>CSS3</sub>
     </td>
-    <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vitejs/vitejs-original.svg" width="42" height="42" alt="Vite" />
-      <br /><sub>Vite</sub>
-    </td>
-    <td align="center" width="96">
+    <td align="center" width="110">
       <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg" width="42" height="42" alt="Supabase" />
       <br /><sub>Supabase</sub>
     </td>
-  </tr>
-  <tr>
-    <td align="center" width="96">
+    <td align="center" width="110">
       <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-plain.svg" width="42" height="42" alt="Firebase" />
       <br /><sub>Firebase</sub>
     </td>
-    <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="42" height="42" alt="PostgreSQL" />
-      <br /><sub>PostgreSQL</sub>
-    </td>
-    <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/maven/maven-original.svg" width="42" height="42" alt="Maven" />
-      <br /><sub>Maven</sub>
-    </td>
-    <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vitest/vitest-original.svg" width="42" height="42" alt="Vitest" />
-      <br /><sub>Vitest</sub>
-    </td>
-    <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="42" height="42" alt="Git" />
-      <br /><sub>Git</sub>
-    </td>
-    <td align="center" width="96">
+    <td align="center" width="110">
       <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" width="42" height="42" alt="GitHub Actions" />
       <br /><sub>Actions</sub>
     </td>
