@@ -137,6 +137,14 @@
 ### GitHub Activity
 
 <p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pavanchakravarti23/pavanchakravarti23/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pavanchakravarti23/pavanchakravarti23/output/github-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/pavanchakravarti23/pavanchakravarti23/output/github-snake-dark.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=pavanchakravarti23&show_icons=true&hide_border=true&bg_color=0B0D10&title_color=FFFFFF&text_color=94A3B8&icon_color=FFFFFF" alt="Pavan Chakravarti GitHub Stats" height="165" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pavanchakravarti23&layout=compact&hide_border=true&bg_color=0B0D10&title_color=FFFFFF&text_color=94A3B8" alt="Top Languages" height="165" />
 </p>
@@ -144,6 +152,13 @@
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=pavanchakravarti23&hide_border=true&background=0B0D10&ring=FFFFFF&fire=E2E8F0&currStreakLabel=FFFFFF&sideLabels=94A3B8&currStreakNum=FFFFFF&sideNums=CBD5E1&dates=64748B" alt="GitHub Streak" height="165" />
 </p>
+
+---
+
+### Recent Activity
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
 
 ---
 
